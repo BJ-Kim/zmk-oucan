@@ -73,14 +73,6 @@
             tap-ms = <10>;
             bindings = <&kp COLON &kp W &kp ENTER>;
         };
-
-        mc_vim_qa: mc_vim_qa {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            wait-ms = <10>;
-            tap-ms = <10>;
-            bindings = <&kp COLON &kp Q &kp A &kp ENTER>;
-        };
     };
 
     /*
@@ -171,18 +163,18 @@
             bindings = <&mc_vim_save>;
         };
 
-        combo_vim_qa {
-            timeout-ms = <40>;
-            layers = <MAC_BASE_LAYER WINDOWS_BASE_LAYER>;
-            key-positions = <23 26>;
-            bindings = <&mc_vim_qa>;
-        };
-
         combo_screenshot {
             timeout-ms = <60>;
             layers = <MAC_BASE_LAYER>;
             key-positions = <1 2 3>;
             bindings = <&kp LG(LC(LS(N4)))>;
+        };
+
+        combo_screenshot_file {
+            timeout-ms = <60>;
+            layers = <MAC_BASE_LAYER>;
+            key-positions = <2 3 4>;
+            bindings = <&kp LG(LS(N4))>;
         };
 
         combo_screenshot_windows {
